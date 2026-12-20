@@ -1,0 +1,3 @@
+Dataset,Nodes,Edges,Average Degree,Minimum Degree,Maximum Degree,Density,Connected Components
+DBLP,317080,1049866,6.6221,1,343,2.08846661642591e-05,1
+Amazon,334863,925872,5.5299,1,549,1.6513834036534368e-05,1
