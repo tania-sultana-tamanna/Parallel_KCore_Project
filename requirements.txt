@@ -1,0 +1,7 @@
+streamlit>=1.36
+pandas
+plotly
+networkx
+numpy
+scipy
+matplotlib

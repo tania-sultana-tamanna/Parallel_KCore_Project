@@ -18,3 +18,7 @@ Thumbs.db
 
 # Secrets
 .env
+
+Datasets/
+*.exe
+build/
